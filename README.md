@@ -10,6 +10,7 @@ Fiecare pattern: problema + solutii ranked (RECOMANDAT → alternative) + gresel
 |--------|----------|---------|
 | [pattern_scraping_antibot.md](pattern_scraping_antibot.md) | 3 | Headed browser, Xvfb, GitHub Actions proxy, Cloudflare |
 | [pattern_telegram_bots.md](pattern_telegram_bots.md) | 5 | Bot setup, alert lifecycle, urgency formatting |
+| [pattern_fact_verification.md](pattern_fact_verification.md) | 4 | Registru fapte legale, fact-guard (watch/verify/scan EUR-Lex), sursa primara, formule testate |
 | [pattern_ai_llm.md](pattern_ai_llm.md) | 8 | Token optimization, output parsing, streaming, tiering |
 | [pattern_apis_integration.md](pattern_apis_integration.md) | 4 | Geo-blocking, provider selection, .env, ANAF |
 | [pattern_database_sqlite.md](pattern_database_sqlite.md) | 5 | Async aggregates, cache TTL, JSON keys, entry points |
